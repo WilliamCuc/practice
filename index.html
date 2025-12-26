@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body onload="renderList()">
+    <button name="button" id="button">Click me</button>
+    <br />
+    <button name="contador" id="contador">Sumar 1</button>
+    <span id="count">0</span>
+    <br />
+    <button name="toggleText" id="toggleText">Show/hide text</button>
+    <p id="text" style="display: none">Texto de prueba</p>
+    <br />
+    <textarea
+      name="textarea"
+      id="textarea"
+      cols="12"
+      rows="3"
+      onkeyup="handleShowText()"
+    ></textarea>
+    <span id="showText"></span>
+    <br />
+    <input type="text" id="textValidate" />
+    <button id="validateButton">Validate</button>
+    <br />
+    <textarea
+      name="characterCount"
+      id="characterCount"
+      cols="12"
+      rows="3"
+      onkeyup="characterCountFunction()"
+    ></textarea>
+    <span id="characterCountDisplay">0</span>
+    <br />
+    <input type="text" id="inputField" />
+    <button id="addButton">Add</button>
+    <div id="itemList"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
